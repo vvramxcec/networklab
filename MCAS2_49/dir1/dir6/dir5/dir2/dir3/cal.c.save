@@ -1,0 +1,17 @@
+#include <stdio.h>
+#include <conio.h>
+voi main()
+{
+	int n1,n2,add,sub,prod,quout,remain;
+	clrscr();
+	printf("\nEnter number 1:");
+	scanf("%d",&n1);
+	printf("\nEnter number 2");
+	scanf("%d",&n2);
+	add=n1+n2;
+	sub=n1-n2;
+	prod=n1*n2;
+	quout=n1/n2;
+	remain=n1%n2;
+	printf("Add:%d",add
+);
